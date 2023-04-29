@@ -1,1 +1,1 @@
-Welcome to the cwab wiki!
+- [Getting Started](https://github.com/cwabcorp/cwab/wiki/Getting-Started)
