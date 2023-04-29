@@ -1,1 +1,2 @@
 - [Getting Started](https://github.com/cwabcorp/cwab/wiki/Getting-Started)
+- [Middleware](https://github.com/cwabcorp/cwab/wiki/Middleware)
