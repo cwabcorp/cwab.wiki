@@ -75,6 +75,7 @@ cargo run
 ```
 
 # 7. Open a new terminal and start the librarian
+This does bookkeeping tasks, like retrying failed jobs, cleaning up old dead jobs, enqueuing scheduled jobs, etc.
 ```bash
 cwab librarian start
 ```
