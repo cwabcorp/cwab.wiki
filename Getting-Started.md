@@ -36,7 +36,7 @@ impl Job for HelloJob {
         "HelloJob"
     }
 
-    async fn perform(&self, input: Option<String>) -> Result<Option<String>, JobError> {
+    async fn perform(&self, input: Option<String>) -> Result<Option<String>, anyhow::Error> {
         let to_print = if let Some(i) = input {
             format!("Hello {}", i)
         } else {
